@@ -15,3 +15,5 @@ Click **Show chart**
 The chart will be displayed for chosen data interval, for chosen currency pair with actual currency pair volumes and trend line.
 
 ![trend least squares regression analysis](https://github.com/AcaciaMan/acacia-forex/blob/master/EURUSD1Year.JPG)
+
+./Forex.jar is executable jar file
